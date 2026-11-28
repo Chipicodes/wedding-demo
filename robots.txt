@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://practice-site-4c2.pages.dev/sitemap.xml
